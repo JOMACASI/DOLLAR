@@ -1,0 +1,19 @@
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Dólar Hoy TRM</title>
+</head>
+<body style="background: #ffffff; margin: 0; padding: 20px; font-family: Arial, sans-serif;">
+
+<h2 style="font-size: 20px; margin-bottom: 10px;">Dólar Hoy (TRM)</h2>
+
+<div id="dolar_wpc2">
+    <a href="https://dolar.wilkinsonpc.com.co/" target="_new" style="text-decoration:none; color:#333;">
+        Ver TRM en WilkinsonPC
+    </a>
+</div>
+
+<script type="text/javascript" src="https://widgets.wilkinsonpc.com.co/curr/curr-usd-cop2.js"></script>
+
+</body>
+</html>
